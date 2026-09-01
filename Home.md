@@ -45,3 +45,11 @@ Esta Wiki reúne informações sobre o funcionamento do sistema, regras de negó
 ## Status do projeto
 
 O sistema está em desenvolvimento contínuo, recebendo melhorias de interface, responsividade e novas funcionalidades.
+
+## Documentação
+
+- [Funcionalidades](Funcionalidades)
+- [Regras de negócio](Regras-de-negócio)
+- [Como usar](Como-usar)
+- [Tecnologias](Tecnologias)
+- [Histórico de versões](Histórico-de-versões)
