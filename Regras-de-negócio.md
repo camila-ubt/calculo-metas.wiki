@@ -1,41 +1,69 @@
-# Regras de negócio
+# Regras de negócio e cálculos
 
-As regras de negócio definem como os cálculos do sistema devem funcionar e quais critérios devem ser considerados para gerar as projeções.
+## Fonte das metas
 
-## Metas
+O Líder Metas é a fonte única dos valores mensais. Para cada mês, a calculadora recebe uma meta para cada combinação de loja e período.
 
-O sistema trabalha com diferentes níveis de meta:
+## Dias equivalentes
 
-- Meta
-- Super Meta
-- Mega Meta
+Para cada loja e período:
 
-Cada nível possui um valor específico definido para o período.
+```text
+dias equivalentes = dias sozinha + (dias em dupla ÷ 2)
+```
 
-## Valor realizado
+Assim, um dia em dupla representa metade da responsabilidade de um dia trabalhado sozinha.
 
-O valor já vendido é descontado da meta correspondente para calcular quanto ainda falta atingir.
+## Meta pessoal
 
-## Dias restantes
+Se `D` é a quantidade de dias do mês selecionado, a parcela de cada loja e período é:
 
-O valor restante é dividido pela quantidade de dias disponíveis até o encerramento do período.
+```text
+parcela = (meta mensal do período ÷ D) × dias equivalentes
+```
 
-## Turnos
+A **Meta pessoal** é a soma das seis parcelas correspondentes às três lojas e aos dois períodos.
 
-Quando o acompanhamento é feito por turno, o sistema considera a divisão do valor necessário entre os períodos de trabalho.
+## Super e Mega
 
-## Lojas
+```text
+Super = Meta pessoal × 1,10
+Mega  = Meta pessoal × 1,20
+```
 
-Os cálculos podem ser realizados individualmente por loja ou considerando o resultado geral.
+Portanto:
 
-## Divisão entre lojas
+- Meta corresponde a 100%;
+- Super corresponde a 110%;
+- Mega corresponde a 120%.
 
-Quando aplicável, o valor restante pode ser dividido entre as lojas para indicar a responsabilidade de cada uma no alcance da meta geral.
+## Valor restante
 
-## Limite de dias
+```text
+valor restante = maior valor entre (objetivo - total vendido) e zero
+```
 
-A quantidade total de dias informada deve respeitar o período correspondente, evitando valores incompatíveis com o mês analisado.
+Quando o total vendido alcança o objetivo, o sistema exibe **Alcançada!** e não apresenta valor negativo.
 
-## Atualização dos resultados
+## Percentual e barra de progresso
 
-Sempre que os valores informados forem alterados, os cálculos devem ser atualizados para refletir a situação mais recente.
+```text
+percentual = (total vendido ÷ objetivo) × 100
+```
+
+O texto pode mostrar percentuais superiores a 100%, limitado visualmente a 999%. A barra de progresso é preenchida no máximo até 100%.
+
+## Média por dia restante
+
+```text
+média necessária = valor restante ÷ dias que ainda faltam trabalhar
+```
+
+Se não houver dias restantes e o objetivo ainda não tiver sido alcançado, o sistema mostra o valor total pendente.
+
+## Validações
+
+- A escala total deve ter pelo menos um dia.
+- A soma dos dias não pode ultrapassar o número de dias do mês.
+- Os dias restantes não podem ultrapassar a escala total nem os dias do mês.
+- Entradas inválidas ou negativas impedem o cálculo.

@@ -1,23 +1,31 @@
-# Cálculo de Metas
+# Calculadora de Metas
 
-Aplicação web desenvolvida para facilitar o acompanhamento de metas de vendas, mostrando quanto ainda falta para atingir os diferentes níveis de meta.
+A Calculadora de Metas é uma aplicação web para acompanhamento individual de metas de vendas. Ela combina a escala informada pela usuária com as metas mensais cadastradas no Líder Metas e mostra o avanço para Meta, Super e Mega.
 
-## Objetivo
+[Abrir a Calculadora de Metas](https://camila-ubt.github.io/calculo-metas/) · [Ver o repositório](https://github.com/camila-ubt/calculo-metas)
 
-Ajudar no acompanhamento diário das vendas, com cálculos automáticos por período, loja e turno.
+## Visão geral
 
-## Principais recursos
-
-- Cálculo de Meta, Super Meta e Mega Meta
-- Projeção por dias restantes
-- Acompanhamento por loja e turno
-- Divisão dos valores necessários
-- Interface responsiva
+- As metas são carregadas automaticamente do Líder Metas.
+- A escala é distribuída por loja, período e dias trabalhados sozinha ou em dupla.
+- O resultado mostra objetivo pessoal, valor restante, percentual alcançado e média necessária por dia restante.
+- Os valores preenchidos na calculadora não são salvos.
 
 ## Documentação
 
-- [Funcionalidades](Funcionalidades)
-- [Regras de negócio](Regras-de-negócio)
 - [Como usar](Como-usar)
+- [Funcionalidades](Funcionalidades)
+- [Regras de negócio e cálculos](Regras-de-negócio)
+- [Integração com o Líder Metas](Integracao-com-o-Lider-Metas)
+- [Arquitetura e segurança](Arquitetura-e-seguranca)
+- [Operação e manutenção](Operacao-e-manutencao)
 - [Tecnologias](Tecnologias)
-- [Histórico de versões](Histórico-de-versões)
+- [Histórico de versões](Historico-de-versoes)
+- [Perguntas frequentes](FAQ)
+- [Glossário](Glossario)
+
+## Versão atual
+
+**v1.0.0 — Primeira versão oficial**
+
+Consulte a página [Histórico de versões](Historico-de-versoes) e a área de [Releases](https://github.com/camila-ubt/calculo-metas/releases) para acompanhar as versões publicadas.

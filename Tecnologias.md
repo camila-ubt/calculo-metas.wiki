@@ -1,31 +1,25 @@
 # Tecnologias
 
-O sistema Cálculo de Metas foi desenvolvido utilizando tecnologias voltadas para aplicações web simples, responsivas e de fácil manutenção.
+A aplicação usa uma arquitetura web estática, sem etapa de compilação.
 
-## JavaScript
+| Tecnologia | Uso no projeto |
+|---|---|
+| HTML | Estrutura da calculadora e página de redirecionamento administrativo |
+| CSS | Aparência, componentes visuais e responsividade |
+| JavaScript | Consulta das metas, validações, cálculos e atualização da interface |
+| Supabase REST | Leitura controlada das metas mensais por função pública |
+| Git e GitHub | Versionamento, revisão por Pull Request, releases e Wiki |
+| GitHub Pages | Publicação da aplicação a partir da branch principal |
 
-Responsável pela lógica dos cálculos, validações e atualização dinâmica dos resultados.
+## Estrutura principal
 
-## HTML
+- `index.html`: estrutura da calculadora;
+- `styles.css`: estilos da aplicação;
+- `app.js`: regras, validações e apresentação dos resultados;
+- `config.js`: configuração pública da integração e seleção de mês e ano;
+- `admin.html`: página informativa que direciona a administração de metas para o Líder Metas;
+- `favicon.svg`: ícone da aplicação.
 
-Utilizado para estruturar os elementos e conteúdos exibidos na aplicação.
+## Dependências externas
 
-## CSS
-
-Responsável pela aparência, organização visual e responsividade da interface.
-
-## Git
-
-Utilizado para controle de versão do código durante o desenvolvimento.
-
-## GitHub
-
-Utilizado para hospedagem do repositório, histórico de alterações, releases e documentação do projeto.
-
-## GitHub Pages
-
-Utilizado para publicação da aplicação na web.
-
-## Versionamento
-
-As alterações realizadas no sistema são registradas por meio de commits, permitindo acompanhar a evolução do projeto.
+O projeto não possui gerenciador de pacotes nem dependências instaladas no repositório. A interface utiliza fontes carregadas pelo Google Fonts e dados públicos controlados fornecidos pelo Supabase.

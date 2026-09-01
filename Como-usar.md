@@ -1,41 +1,48 @@
 # Como usar
 
-Esta página apresenta o fluxo básico de utilização do sistema Cálculo de Metas.
+## 1. Escolha o mês
 
-## 1. Informar os valores
+Abra a [Calculadora de Metas](https://camila-ubt.github.io/calculo-metas/) e selecione o mês e o ano desejados. A lista mostra somente os períodos que possuem metas disponíveis no Líder Metas.
 
-Preencha os campos com os valores solicitados pelo sistema, como:
+## 2. Preencha a escala completa
 
-- Valor já vendido;
-- Meta definida;
-- Quantidade de dias restantes;
-- Quantidade de turnos;
-- Informações das lojas, quando necessário.
+Em **Dias na escala**, informe todos os dias trabalhados e ainda previstos no mês, separados por:
 
-## 2. Conferir os dados
+- loja;
+- período da manhã ou da noite;
+- trabalho sozinha ou em dupla.
 
-Antes de calcular, verifique se os valores informados estão corretos e correspondem ao período analisado.
+Não informe somente os dias que ainda faltam. A meta pessoal é calculada a partir da escala total do mês.
 
-## 3. Visualizar os resultados
+## 3. Informe o andamento do mês
 
-Após o preenchimento, o sistema apresenta automaticamente quanto ainda falta para atingir:
+Preencha:
 
-- Meta;
-- Super Meta;
-- Mega Meta.
+- **Total vendido:** soma das vendas realizadas até o momento;
+- **Dias que ainda faltam trabalhar:** somente os dias futuros, contados a partir da data da consulta.
 
-## 4. Acompanhar por dia
+## 4. Calcule
 
-O sistema também calcula quanto precisa ser vendido por dia com base na quantidade de dias restantes.
+Selecione **Calcular minhas metas**. A aplicação exibirá três cartões:
 
-## 5. Acompanhar por loja ou turno
+- **Meta:** 100% da meta pessoal;
+- **Super:** 110% da meta pessoal;
+- **Mega:** 120% da meta pessoal.
 
-Quando aplicável, os resultados podem ser visualizados de forma separada por loja e por turno.
+Cada cartão mostra o objetivo, o percentual alcançado, quanto falta e a média necessária por dia restante.
 
-## 6. Atualizar os valores
+## 5. Atualize quando necessário
 
-À medida que novas vendas forem realizadas, atualize os valores informados para obter uma nova projeção.
+Para uma nova projeção, atualize o total vendido e os dias restantes. Use **Limpar tudo** ou **Apagar e fazer novo cálculo** para reiniciar o formulário.
 
-## Observação
+## Validações importantes
 
-Os resultados apresentados pelo sistema dependem diretamente das informações inseridas pelo usuário. Por isso, é importante manter os valores atualizados.
+- É necessário informar pelo menos um dia de escala.
+- O total da escala não pode ultrapassar a quantidade de dias do mês selecionado.
+- Os dias restantes não podem ser maiores que o total da escala.
+- Valores negativos ou incompatíveis não são aceitos.
+- Se as metas não puderem ser carregadas, a calculadora informa que elas estão indisponíveis.
+
+## Privacidade dos dados preenchidos
+
+Na implementação atual, escala e vendas permanecem somente na página durante o uso. Esses valores não são gravados e são apagados ao limpar o formulário ou recarregar a página.
