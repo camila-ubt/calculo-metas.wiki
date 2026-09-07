@@ -26,6 +26,6 @@ A Calculadora de Metas é uma aplicação web para acompanhamento individual de 
 
 ## Versão atual
 
-**v1.0.0 — Primeira versão oficial**
+**v1.1.0 — Acesso ao Cálculo PA e política de segurança.**
 
 Consulte a página [Histórico de versões](Historico-de-versoes) e a área de [Releases](https://github.com/camila-ubt/calculo-metas/releases) para acompanhar as versões publicadas.

@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## v1.1.0 — Acesso ao Cálculo PA e política de segurança
+
+Publicada em **7 de setembro de 2026**.
+
+- Link de acesso ao Cálculo PA na calculadora.
+- Política de segurança com orientações para relatar vulnerabilidades.
+- Versão e autoria no rodapé, README e Wiki atualizados.
+
+Proteção da `main` verificada: PR obrigatório, sem bypass de administradores, bloqueio de exclusão e de sobrescrita forçada do histórico. Essa configuração pertence ao repositório, não ao pacote da aplicação.
+
 ## v1.0.0 — Primeira versão oficial
 
 Primeira versão estável da Calculadora de Metas, publicada em 31 de agosto de 2026.
